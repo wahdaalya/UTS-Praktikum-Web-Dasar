@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wahda's Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-wrap">
+        <div class="logo">
+          Wahda's
+          <span>Collection</span>
+        </div>
+
+        <nav class="nav">
+          <a href="#home">Beranda</a>
+          <a href="#produk">Produk</a>
+          <a href="#pembelian">Pembelian</a>
+          <a href="#katalog-dinamis">Katalog</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-wrap">
+          <div class="hero-content">
+            <p class="mini-text">WELCOME TO OUR STORE</p>
+            <h1>Elegant Fashion with Soft and Timeless Beauty</h1>
+
+            <p class="hero-description">
+              <strong>Wahda’s Collection</strong>
+              menghadirkan pilihan fashion wanita dengan nuansa soft, clean, dan classy. Dirancang
+              untuk melengkapi tampilan harianmu dengan gaya yang effortless dan modern.
+            </p>
+
+            <p class="hero-description">
+              Temukan outfit elegan dengan sentuhan manis dan aesthetic yang timeless.
+            </p>
+
+            <p class="hero-quote">Because every detail matters.</p>
+
+            <div class="hero-buttons">
+              <a href="#produk" class="btn btn-primary">Lihat Koleksi</a>
+              <a href="#pembelian" class="btn btn-secondary">Belanja Sekarang</a>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="hero-image">
+              <img src="foto_home.png" alt="Koleksi fashion Wahda's Collection" />
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-card">
+                <h3>75K+</h3>
+                <p>Pengikut</p>
+              </div>
+              <div class="stat-card">
+                <h3>210+</h3>
+                <p>Produk</p>
+              </div>
+              <div class="stat-card">
+                <h3>4.9</h3>
+                <p>Rating</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="container features-wrap">
+          <div class="feature-item">
+            <h3>Elegant Style</h3>
+            <p>Koleksi soft tone dengan nuansa classy dan feminin.</p>
+          </div>
+          <div class="feature-item">
+            <h3>Easy Shopping</h3>
+            <p>Pilih produk, simpan ke keranjang, lalu checkout dengan mudah.</p>
+          </div>
+          <div class="feature-item">
+            <h3>Premium Look</h3>
+            <p>Tampilan clean, modern, dan aesthetic untuk daily outfit.</p>
+          </div>
+          <div class="feature-item">
+            <h3>Simple & Chic</h3>
+            <p>Desain simple namun tetap memikat di setiap momen.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="produk-section" id="produk">
+        <div class="container">
+          <div class="section-heading">
+            <p class="mini-text">Produk Pilihan</p>
+            <h2>Our Best Collections</h2>
+            <p>“ Elegance in every look, made for your daily style ”</p>
+          </div>
+
+          <div class="produk-grid">
+            <article class="produk-card">
+              <span class="badge">BEST SELLER</span>
+              <img src="cardigan.jpg" alt="Cardigan Knitwear" />
+              <div class="produk-info">
+                <p class="kategori">WANITA • OUTER</p>
+                <h3>Cardigan Knitwear</h3>
+                <p class="desc">
+                  Cardigan rajut lembut dengan warna netral yang elegan dan nyaman dipakai harian.
+                </p>
+                <div class="produk-bottom">
+                  <h4>Rp 300.000</h4>
+                  <button
+                    type="button"
+                    class="small-btn add-cart-btn"
+                    data-name="Cardigan Knitwear"
+                    data-price="300000"
+                  >
+                    + Keranjang
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="produk-card">
+              <span class="badge badge-soft">NEW</span>
+              <img src="kemeja.jpg" alt="Ivory Bow Blazer" />
+              <div class="produk-info">
+                <p class="kategori">WANITA • BLAZER</p>
+                <h3>Ivory Bow Blazer</h3>
+                <p class="desc">
+                  Blazer elegan warna ivory yang memberikan tampilan feminin, rapi, dan classy.
+                </p>
+                <div class="produk-bottom">
+                  <h4>Rp 400.000</h4>
+                  <button
+                    type="button"
+                    class="small-btn add-cart-btn"
+                    data-name="Ivory Bow Blazer"
+                    data-price="400000"
+                  >
+                    + Keranjang
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="produk-card">
+              <span class="badge badge-soft">TRENDING</span>
+              <img src="top.jpg" alt="Lace Crop Top" />
+              <div class="produk-info">
+                <p class="kategori">WANITA • TOP</p>
+                <h3>Lace Crop Top</h3>
+                <p class="desc">
+                  Crop top feminine dengan detail manis yang cocok dipadukan dengan rok maupun
+                  celana.
+                </p>
+                <div class="produk-bottom">
+                  <h4>Rp 200.000</h4>
+                  <button
+                    type="button"
+                    class="small-btn add-cart-btn"
+                    data-name="Lace Crop Top"
+                    data-price="200000"
+                  >
+                    + Keranjang
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="produk-card">
+              <span class="badge badge-soft">NEW</span>
+              <img src="celana.jpg" alt="Cream Wide Pants" class="img-celana" />
+              <div class="produk-info">
+                <p class="kategori">WANITA • PANTS</p>
+                <h3>Cream Wide Pants</h3>
+                <p class="desc">
+                  Celana wide leg berwarna cream dengan tampilan soft, clean, dan cocok untuk gaya
+                  modern.
+                </p>
+                <div class="produk-bottom">
+                  <h4>Rp 270.000</h4>
+                  <button
+                    type="button"
+                    class="small-btn add-cart-btn"
+                    data-name="Cream Wide Pants"
+                    data-price="270000"
+                  >
+                    + Keranjang
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="produk-card">
+              <span class="badge">LIMITED</span>
+              <img src="jeans.jpg" alt="High Waist Jeans" class="img-celana" />
+              <div class="produk-info">
+                <p class="kategori">WANITA • DENIM</p>
+                <h3>High Waist Jeans</h3>
+                <p class="desc">
+                  Jeans high waist dengan potongan clean dan modern untuk tampilan effortless dan
+                  stylish.
+                </p>
+                <div class="produk-bottom">
+                  <h4>Rp 300.000</h4>
+                  <button
+                    type="button"
+                    class="small-btn add-cart-btn"
+                    data-name="High Waist Jeans"
+                    data-price="300000"
+                  >
+                    + Keranjang
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="produk-card">
+              <span class="badge badge-soft">CLASSIC</span>
+              <img src="pants.jpg" alt="Casual Pants" class="img-celana" />
+              <div class="produk-info">
+                <p class="kategori">WANITA • PANTS</p>
+                <h3>Casual Pants</h3>
+                <p class="desc">
+                  Celana soft brown dengan nuansa classy yang cocok untuk tampilan chic dan santai.
+                </p>
+                <div class="produk-bottom">
+                  <h4>Rp 250.000</h4>
+                  <button
+                    type="button"
+                    class="small-btn add-cart-btn"
+                    data-name="Casual Pants"
+                    data-price="250000"
+                  >
+                    + Keranjang
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="produk-card">
+              <span class="badge badge-sale">SALE</span>
+              <img src="rok.jpg" alt="Pleated Skirt Soft Tone" />
+              <div class="produk-info">
+                <p class="kategori">WANITA • SKIRT</p>
+                <h3>Pleated Skirt Soft Tone</h3>
+                <p class="desc">
+                  Rok panjang flowy dengan warna earthy yang memberi kesan anggun, simple, dan
+                  aesthetic.
+                </p>
+                <div class="produk-bottom">
+                  <h4>Rp 200.000</h4>
+                  <button
+                    type="button"
+                    class="small-btn add-cart-btn"
+                    data-name="Pleated Skirt Soft Tone"
+                    data-price="200000"
+                  >
+                    + Keranjang
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="produk-card">
+              <span class="badge badge-soft">NEW</span>
+              <img src="rok_mini.jpg" alt="Mini Skirt Lace Cream" />
+              <div class="produk-info">
+                <p class="kategori">WANITA • MINI SKIRT</p>
+                <h3>Mini Skirt Lace Cream</h3>
+                <p class="desc">
+                  Rok mini dengan detail lace elegan untuk tampilan girly, manis, dan fashionable.
+                </p>
+                <div class="produk-bottom">
+                  <h4>Rp 200.000</h4>
+                  <button
+                    type="button"
+                    class="small-btn add-cart-btn"
+                    data-name="Mini Skirt Lace Cream"
+                    data-price="200000"
+                  >
+                    + Keranjang
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="produk-card">
+              <span class="badge">BEST LOOK</span>
+              <img src="rokc_oklat.jpg" alt="Brown Midi Skirt" />
+              <div class="produk-info">
+                <p class="kategori">WANITA • MIDI SKIRT</p>
+                <h3>Brown Midi Skirt</h3>
+                <p class="desc">
+                  Rok coklat dengan siluet elegan untuk tampilan feminin, hangat, dan berkelas.
+                </p>
+                <div class="produk-bottom">
+                  <h4>Rp 300.000</h4>
+                  <button
+                    type="button"
+                    class="small-btn add-cart-btn"
+                    data-name="Brown Midi Skirt"
+                    data-price="300000"
+                  >
+                    + Keranjang
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="order-section" id="pembelian">
+        <div class="container">
+          <div class="section-heading">
+            <p class="mini-text">Form Pembelian</p>
+            <h2>Checkout Pesananmu</h2>
+            <p>Isi data pembelian dengan lengkap dan benar.</p>
+          </div>
+
+          <form id="orderForm" novalidate class="order-form">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" placeholder="Masukkan nama lengkap" required />
+              <small class="error" id="namaError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="contoh@email.com" required />
+              <small class="error" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="telepon">Nomor Telepon</label>
+              <input
+                type="number"
+                id="telepon"
+                placeholder="Masukkan nomor telepon"
+                min="1"
+                required
+              />
+              <small class="error" id="teleponError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="password">Kode Pesanan</label>
+              <input
+                type="password"
+                id="password"
+                placeholder="Minimal 6 karakter"
+                minlength="6"
+                required
+              />
+              <small class="error" id="passwordError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="produkPilihan">Produk dari Keranjang</label>
+              <select id="produkPilihan" required>
+                <option value="">-- Pilih Produk dari Keranjang --</option>
+              </select>
+              <small class="error" id="produkError"></small>
+            </div>
+
+            <div class="form-group">
+              <label>Ukuran</label>
+              <div class="inline-options">
+                <label>
+                  <input type="radio" name="ukuran" value="S" />
+                  S
+                </label>
+                <label>
+                  <input type="radio" name="ukuran" value="M" />
+                  M
+                </label>
+                <label>
+                  <input type="radio" name="ukuran" value="L" />
+                  L
+                </label>
+                <label>
+                  <input type="radio" name="ukuran" value="XL" />
+                  XL
+                </label>
+              </div>
+              <small class="error" id="ukuranError"></small>
+            </div>
+
+            <div class="order-summary" id="orderSummary">
+              <h3>Ringkasan Pesanan</h3>
+              <p id="summaryProduk">Produk: -</p>
+              <p id="summaryUkuran">Ukuran: -</p>
+              <p id="summaryHarga">Harga: Rp 0</p>
+            </div>
+
+            <div class="form-group">
+              <label>Metode Pembayaran</label>
+              <div class="inline-options">
+                <label>
+                  <input type="radio" name="pembayaran" value="Transfer Bank" />
+                  Transfer Bank
+                </label>
+                <label>
+                  <input type="radio" name="pembayaran" value="E-Wallet" />
+                  E-Wallet
+                </label>
+                <label>
+                  <input type="radio" name="pembayaran" value="COD" />
+                  COD
+                </label>
+              </div>
+              <small class="error" id="pembayaranError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="alamat">Alamat Pengiriman</label>
+              <textarea
+                id="alamat"
+                rows="4"
+                placeholder="Masukkan alamat lengkap"
+                required
+              ></textarea>
+              <small class="error" id="alamatError"></small>
+            </div>
+
+            <div class="form-group">
+              <label class="agree-label">
+                <input type="checkbox" id="persetujuan" />
+                Saya menyetujui data pesanan yang saya isi sudah benar
+              </label>
+              <small class="error" id="persetujuanError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Kirim Pesanan</button>
+            <p id="successMessage" class="success-message"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="dynamic-section" id="katalog-dinamis">
+        <div class="container">
+          <div class="section-heading">
+            <p class="mini-text">Katalog Dinamis</p>
+            <h2>Featured Products</h2>
+            <p>Produk pilihan dengan kualitas terbaik.</p>
+          </div>
+
+          <div class="dynamic-form">
+            <input type="text" id="namaItem" placeholder="Nama produk" />
+            <input type="text" id="kategoriItem" placeholder="Kategori" />
+            <input type="number" id="hargaItem" placeholder="Harga" min="1" />
+            <button type="button" class="btn btn-primary" id="tambahItemBtn">Tambah Item</button>
+          </div>
+          <small class="error" id="dynamicError"></small>
+
+          <div class="dynamic-list" id="dynamicList"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="kontak">
+      <div class="container footer-wrap">
+        <div>
+          <h3>Wahda's Collection</h3>
+          <p>Fashion online store dengan nuansa soft, elegan, dan classy.</p>
+        </div>
+        <div>
+          <p>Email: wahdacollection@email.com</p>
+          <p>Instagram: @wahda.collections</p>
+          <p>WhatsApp: 0812-8450-2849</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
